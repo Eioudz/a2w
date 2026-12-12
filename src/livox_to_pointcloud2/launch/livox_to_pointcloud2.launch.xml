@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="use_sim_time" default="false"/>
+  <arg name="livox_custom_topic" default="/livox/lidar"/>
+  <arg name="livox_pcloud_topic" default="/converted_pointcloud2"/>
+  
+  <node pkg="livox_to_pointcloud2" exec="livox_to_pointcloud2_node">
+    <param name="use_sim_time" value="$(var use_sim_time)"/>
+    <param name="sub_topic" value="$(var livox_custom_topic)"/>
+    <param name="pub_topic" value="$(var livox_pcloud_topic)"/>
+  </node>
+</launch>

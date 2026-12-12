@@ -1,0 +1,15 @@
+# colcon 构建产物
+/build/
+/install/
+/log/
+src/build/
+src/install/
+src/log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 编辑器
+.vscode/
